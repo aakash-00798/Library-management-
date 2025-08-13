@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community Library</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Community Library</h1>
+
+    <section>
+      <h2>All Books</h2>
+      <button id="loadBooks">Load Books</button>
+      <ul id="bookList"></ul>
+    </section>
+
+    <section>
+      <h2>Add New Book</h2>
+      <input type="text" id="title" placeholder="Title">
+      <input type="text" id="author" placeholder="Author">
+      <input type="number" id="copies" placeholder="Available Copies">
+      <button id="addBook">Add Book</button>
+    </section>
+
+    <section>
+      <h2>Search Book</h2>
+      <input type="text" id="searchTitle" placeholder="Enter title">
+      <button id="searchBook">Search</button>
+      <div id="searchResult"></div>
+    </section>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
